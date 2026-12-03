@@ -1,5 +1,7 @@
-site_name: Eye By Proctorme
-site_url: https://mydomain.org
+site_name: "Eye Proctor API Docs: Proctoring Widget Integration"
+site_url: https://docs.eyeproctor.com/
+site_description: >-
+  Developer docs for the Eye Proctor widget: install with one script, add your API key, configure assessments and listen to real-time proctoring events.
 theme:
   icon:
     admonition:
